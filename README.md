@@ -7,8 +7,8 @@
 ## 整机结构
 
 <p align="center">
-  <a href="./doc/image/assembly2.png"><img src="./doc/image/assembly2.png" width="47%" alt="Microduck 整机斜前视图，可见头壳、颈部、躯干和左右腿"></a>
-  <a href="./doc/image/assembly1.png"><img src="./doc/image/assembly1.png" width="44%" alt="Microduck 走路版总装三视图，包含正视图、左视图和俯视图"></a>
+  <a href="./doc/image/assembly2.png"><img src="./doc/image/assembly2.png" width="23.5%" alt="Microduck 整机斜前视图，可见头壳、颈部、躯干和左右腿"></a>
+  <a href="./doc/image/assembly1.png"><img src="./doc/image/assembly1.png" width="22%" alt="Microduck 走路版总装三视图，包含正视图、左视图和俯视图"></a>
 </p>
 
 左图展示整机外观，右图是走路版的三视图。正视图可以用来核对左右腿和脚掌的朝向，左视图能看清头部、颈部支架和躯干的相对位置，俯视图则展示了头壳宽度和两侧大腿的位置。点击任一图片可查看原图。
@@ -21,7 +21,9 @@
 
 头部最容易辨认的是带散热槽的上壳和带圆孔的面板。面板中央的圆孔对应黄色眼圈，下方的 U 形件是下颌。第二排展示了颈部连接片，以及与俯仰、偏航和横滚运动相关的零件。
 
-![头部与颈部的 10 个 STL 模型，第一排为头壳与面部，第二排为颈部连接与传动件](./doc/image/stl_head_neck.png)
+<p align="center">
+  <a href="./doc/image/stl_head_neck.png"><img src="./doc/image/stl_head_neck.png" width="50%" alt="头部与颈部的 10 个 STL 模型，第一排为头壳与面部，第二排为颈部连接与传动件"></a>
+</p>
 
 | 部位 | STL 文件 |
 | --- | --- |
@@ -34,7 +36,9 @@
 
 左右外壳的顶部开口和安装孔不同，选件时可以对照第一排区分方向。第二排的电池托架呈 U 形，电源支架是一块带卡扣的竖板，电路板固定片两端各有一个安装孔。
 
-![躯干的 7 个 STL 模型，包括左右外壳、躯干底板、电机支架和三个内部固定件](./doc/image/stl_body.png)
+<p align="center">
+  <a href="./doc/image/stl_body.png"><img src="./doc/image/stl_body.png" width="50%" alt="躯干的 7 个 STL 模型，包括左右外壳、躯干底板、电机支架和三个内部固定件"></a>
+</p>
 
 | 部位 | STL 文件 |
 | --- | --- |
@@ -47,7 +51,9 @@
 
 文件名中的 `left`、`_l` 表示左侧，`right`、`_r` 表示右侧。脚踝、脚掌和脚底垫各有左右两个模型。髋部连接件只收录了 `hip_l.stl`，目录中没有单独的 `hip_r.stl`。
 
-![腿足的 12 个 STL 模型，依次展示髋部和大腿、腿部连杆和脚踝、左右脚掌与脚底垫](./doc/image/stl_legs_feet.png)
+<p align="center">
+  <a href="./doc/image/stl_legs_feet.png"><img src="./doc/image/stl_legs_feet.png" width="50%" alt="腿足的 12 个 STL 模型，依次展示髋部和大腿、腿部连杆和脚踝、左右脚掌与脚底垫"></a>
+</p>
 
 | 部位 | STL 文件 |
 | --- | --- |
@@ -61,7 +67,9 @@
 
 下图把零件分为 9 盘。第 01 盘里最高的零件是头部上壳，第 04 盘是眼圈。走路版的脚掌和脚底垫分别在第 05、06 盘，轮滑版的滚轮支架在第 07 盘。第 08、09 盘标有“金属件打样”，选用加工方式时请留意这两组零件。
 
-![Microduck 零件分盘参考图，包含外壳、支架、眼圈、脚底垫和金属打样件](./doc/image/3D_Print.png)
+<p align="center">
+  <a href="./doc/image/3D_Print.png"><img src="./doc/image/3D_Print.png" width="50%" alt="Microduck 零件分盘参考图，包含外壳、支架、眼圈、脚底垫和金属打样件"></a>
+</p>
 
 同一个模型可能需要制作多件，例如第 07 盘中的两个滚轮支架都对应 `roller_blade.stl`。切片前请按装配位置核对数量。仓库提供 STL 和排版截图，未包含切片工程或打印参数。
 
@@ -71,7 +79,7 @@
 
 | IMU 与电源板 · Assembly | 开关板 · Switch |
 | :---: | :---: |
-| ![IMU 与电源板，顶部为电源输入，左右两侧是三个舵机接口，底部为调试焊盘](./doc/image/IMU%26PWR.png) | ![细长的开关板，左侧为滑动开关 SW1，右侧可见 P1 焊盘](./doc/image/Switch.png) |
+| <a href="./doc/image/IMU%26PWR.png"><img src="./doc/image/IMU%26PWR.png" width="50%" alt="IMU 与电源板，顶部为电源输入，左右两侧是三个舵机接口，底部为调试焊盘"></a> | <a href="./doc/image/Switch.png"><img src="./doc/image/Switch.png" width="50%" alt="细长的开关板，左侧为滑动开关 SW1，右侧可见 P1 焊盘"></a> |
 | `Assembly_SCH` · `Assembly_PCB` | `Switch_SCH` · `Switch_PCB` |
 
 ### IMU 与电源板
@@ -88,7 +96,9 @@
 
 点击下图打开 [IMU 与电源板原理图 PDF](./PCB_Project/IMU%26PWR_v1_1_SCH.pdf)。左侧为电源输入、IMU 和半双工收发电路，中间为逻辑供电与控制器，右侧为总线接口和测试焊盘。
 
-[![IMU 与电源板原理图全页预览](./doc/image/imu_power_schematic.png)](./PCB_Project/IMU%26PWR_v1_1_SCH.pdf)
+<p align="center">
+  <a href="./PCB_Project/IMU%26PWR_v1_1_SCH.pdf"><img src="./doc/image/imu_power_schematic.png" width="50%" alt="IMU 与电源板原理图全页预览"></a>
+</p>
 
 > **版本提示**　PDF 文件名标注为 `v1_1`，板上丝印为 `PWR_IMU_v1.1`，原理图标题栏标注为 `V1.0`。制板前请对照 EDA 工程核对版本。
 
@@ -102,7 +112,7 @@
 
 | Radxa ZERO 3W | RPI Robot HAT |
 | :---: | :---: |
-| ![Radxa ZERO 3W 主板外形及规格，图中标注尺寸为 65 mm × 30 mm](./doc/image/radxa_zero_3w.png) | ![RPI Robot HAT 扩展板，展示排针、插座和音频接线端子](./doc/image/elec_RPI_Robot_HAT.png) |
+| <a href="./doc/image/radxa_zero_3w.png"><img src="./doc/image/radxa_zero_3w.png" width="50%" alt="Radxa ZERO 3W 主板外形及规格，图中标注尺寸为 65 mm × 30 mm"></a> | <a href="./doc/image/elec_RPI_Robot_HAT.png"><img src="./doc/image/elec_RPI_Robot_HAT.png" width="50%" alt="RPI Robot HAT 扩展板，展示排针、插座和音频接线端子"></a> |
 | 图中标注板卡尺寸为 65 mm × 30 mm，可对照排针和侧边接口预留安装空间。 | 图中可见 `Speak.` 和 `Mics.` 端子，以及多组带编号的插座，便于核对接口方向。 |
 
 ## 文件结构
